@@ -30,9 +30,9 @@ The dataset contains the user prompt, as well as the response from both LLMs, an
 
 # Progress
 - [x] Project set-up
-- [] Dataset exploration
-- [] Data preprocessing
-- [] Baseline model
-- [] Transformer fine tuning
-- [] Model evaluation
-- [] Kaggle submission
+- [ ] Dataset exploration
+- [ ] Data preprocessing
+- [ ] Baseline model
+- [ ] Transformer fine tuning
+- [ ] Model evaluation
+- [ ] Kaggle submission
